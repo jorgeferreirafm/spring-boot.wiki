@@ -30,3 +30,9 @@ High-level we can consider several approaches, Monolithic architectures, Microse
 Lately, I have been playing a role of a solution architect when I became more familiar with the Microservices architecture and tools built to support all of this concept. Although there are different frameworks to build microservices, because of my background and also because of the number of Java resources available, I start looking into the Spring Boot framework to develop microservices. 
 
 As part of this on-going exercise, I have been developing a few POCs that I want to share and improve. basically, this is the motto for this page and GIT project.
+
+
+
+Cool Java libs references
+
+`https://github.com/akullpp/awesome-java`
