@@ -37,7 +37,7 @@ Example
     @Setter
     public class LombokSample {
     	
-        	private String value1;
+            private String value1;
         
     	    private String value2;
     	
