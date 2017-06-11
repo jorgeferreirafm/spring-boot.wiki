@@ -20,15 +20,15 @@ Note: In addition to the jar dependency, additional configurations are required 
 Example
 
 
-ackage io.github.jffm.springboot.samples.utils;
-
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.EqualsAndHashCode;
-import lombok.Getter;
-import lombok.Setter;
-import lombok.ToString;
-
+    package io.github.jffm.springboot.samples.utils;
+    
+    import lombok.AllArgsConstructor;
+    import lombok.Builder;
+    import lombok.EqualsAndHashCode;
+    import lombok.Getter;
+    import lombok.Setter;
+    import lombok.ToString;
+    
     @ToString
     @AllArgsConstructor
     @EqualsAndHashCode
